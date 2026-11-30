@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": ".",
+    "outDir": "./dist/nexus-3d",
+    "declaration": true,
+    "sourceMap": false,
+    "types": []
+  },
+  "include": ["src/**/*.ts", "demo/**/*.ts"],
+  "exclude": ["node_modules", "dist", "tests"]
+}

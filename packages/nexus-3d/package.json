@@ -1,0 +1,28 @@
+{
+  "name": "@nexus/3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nexus 3D: escenas cinematográficas por scroll con Three.js, GSAP y Spark (Gaussian Splatting).",
+  "exports": {
+    ".": "./src/index.ts",
+    "./shots": "./src/shots.ts",
+    "./quality": "./src/quality.ts",
+    "./fields": "./src/fields.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && node scripts/kit.mjs && test -f dist/nexus-3d/src/index.js && test -f dist/kit/index.html && test -f dist/kit/vendor/three/three.module.js && test -f dist/kit/vendor/spark/spark.module.js && test -f dist/kit/vendor/gsap/index.js",
+    "kit": "node scripts/kit.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "5.3.0",
+    "@fontsource/instrument-sans": "5.3.0",
+    "@sparkjsdev/spark": "2.4.0",
+    "gsap": "3.15.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0"
+  }
+}
