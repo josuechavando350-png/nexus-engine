@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexus 3D · Demo</title>
+<meta name="description" content="Demo de Nexus 3D: una escena cinematográfica en 3D que se recorre con el scroll, dibujada en el navegador sin video.">
+<meta name="theme-color" content="#05070a">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/three.module.js",
+    "three/addons/": "./vendor/three/addons/",
+    "@sparkjsdev/spark": "./vendor/spark/spark.module.js",
+    "gsap": "./vendor/gsap/index.js",
+    "gsap/ScrollTrigger": "./vendor/gsap/ScrollTrigger.js",
+    "gsap/SplitText": "./vendor/gsap/SplitText.js"
+  }
+}
+</script>
+<script type="module" src="./app/demo/main.js"></script>
+</head>
+<body>
+<a class="n3d-skip" href="#main-content">Saltar al contenido</a>
+<canvas id="n3d-canvas" class="n3d-canvas" aria-hidden="true"></canvas>
+<div class="n3d-poster-art" aria-hidden="true"></div>
+
+<header class="n3d-top">
+  <span class="n3d-mark">Nexus 3D</span>
+  <span class="n3d-note">Demo</span>
+</header>
+
+<main id="main-content" class="n3d-track" tabindex="-1">
+  <section class="n3d-act n3d-act--hero" aria-labelledby="t-hero">
+    <div class="n3d-copy">
+      <h1 id="t-hero" data-reveal>Llegar desde arriba</h1>
+      <p data-reveal>Haz scroll. La cámara baja entre las nubes hasta el destino, y todo se dibuja en tu navegador, sin video.</p>
+    </div>
+  </section>
+
+  <section class="n3d-act n3d-act--right" aria-labelledby="t-clouds">
+    <div class="n3d-copy">
+      <h2 id="t-clouds" data-reveal>Las nubes no son una foto</h2>
+      <p data-reveal>Son miles de puntos de luz en tres dimensiones, lo que se llama Gaussian splats. Por eso se mueven contigo y se ven reales desde cualquier ángulo.</p>
+    </div>
+  </section>
+
+  <section class="n3d-act" aria-labelledby="t-arrive">
+    <div class="n3d-copy">
+      <h2 id="t-arrive" data-reveal>El destino aparece</h2>
+      <p data-reveal>Aquí va el hotel, la playa o el desarrollo inmobiliario. Con Spark se puede usar un escaneo real hecho con un celular.</p>
+    </div>
+  </section>
+
+  <section class="n3d-act n3d-act--end" aria-labelledby="t-end">
+    <div class="n3d-copy">
+      <h2 id="t-end" data-reveal>Así se vende un viaje antes de despegar</h2>
+      <a class="n3d-cta" href="https://nexusbotstudio.com">Quiero un sitio así</a>
+      <p class="n3d-fine">Escena generada con código: nubes, mar, montañas y una torre de luces. En celular se dibuja más ligera; con movimiento reducido, la cámara cambia de plano sin animar.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
