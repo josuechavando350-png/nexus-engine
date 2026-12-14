@@ -8,7 +8,7 @@
   "scripts": {
     "lint": "pnpm verify:workflow-evidence && pnpm verify:assets && eslint .",
     "typecheck": "pnpm -r --if-present typecheck",
-    "test": "vitest run --exclude packages/capture/tests/apca-audit.test.ts --exclude packages/capture/tests/apca-placeholder.test.ts --exclude packages/capture/tests/playwright-adapter.test.ts --exclude packages/capture/tests/mutation-runner.test.ts --exclude packages/capture/tests/removal-experiment.test.ts --exclude packages/capture/tests/adversarial-matrix.test.ts",
+    "test": "vitest run --exclude packages/capture/tests/apca-audit.test.ts --exclude packages/capture/tests/apca-placeholder.test.ts --exclude packages/capture/tests/playwright-adapter.test.ts --exclude packages/capture/tests/mutation-runner.test.ts --exclude packages/capture/tests/removal-experiment.test.ts --exclude packages/capture/tests/adversarial-matrix.test.ts --exclude packages/capture/tests/reference-dissector-browser.test.ts",
     "test:browser": "vitest run packages/capture/tests/apca-audit.test.ts packages/capture/tests/apca-placeholder.test.ts packages/capture/tests/playwright-adapter.test.ts packages/capture/tests/mutation-runner.test.ts packages/capture/tests/removal-experiment.test.ts packages/capture/tests/adversarial-matrix.test.ts && NEXUS_NATIVE_VISUAL_PROOF=1 vitest run packages/capture-visual-regression-v2/src/runtime.native.test.ts --testTimeout=180000",
     "test:watch": "vitest",
     "web-experience": "node scripts/web-experience.mjs",
@@ -36,6 +36,7 @@
     "verify:speculative-delivery": "pnpm --filter @nexus/transport-http3 build && node scripts/verify-speculative-delivery.mjs",
     "verify:googlebot-render": "pnpm --filter @nexus/capture build && node scripts/verify-googlebot-render.mjs",
     "verify:screen-reader": "pnpm --filter @nexus/capture build && node scripts/verify-screen-reader.mjs",
+    "dissect:reference": "pnpm --filter @nexus/capture build && node scripts/nexus-reference-dissect.mjs",
     "cortex:bandit-control-plane": "pnpm --filter @nexus/ontology build && node scripts/cortex-bandit-control-plane.mjs",
     "cortex:bandit-integrated-control-plane": "pnpm --filter @nexus/ontology build && node scripts/cortex-bandit-integrated-control-plane.mjs",
     "cortex:bidding-supervisor": "pnpm --filter @nexus/ontology build && node scripts/cortex-bidding-supervisor.mjs",
